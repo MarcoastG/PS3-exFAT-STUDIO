@@ -1,0 +1,17 @@
+Key Features
+Multi-System exFAT Management: Scans and organizes PS3ISO, PS2ISO, PSXISO (.bin/.cue & .chd), and PSPISO directories across your connected drives.
+
+Automatic Title ID & Cover Art: Resolves game Title IDs and fetches cover art from GameTDB with local caching and one-click cover transfers between your PC and exFAT drive.
+
+Built-In PKG-to-ISO Converter: Convert .pkg files into playable ISOs directly inside PS3-exFAT-STUDIO—no external command-line tools required.
+
+Integrated PS3 Homebrew Store: Browse, filter, and download the latest Homebrew PKGs directly from the front menu, grouped cleanly and sorted newest-to-oldest.
+
+Library Cleanup & Organization: Console-specific filtering, duplicate-cover removal, conflict-safe file renaming, and full-screen XMB-inspired navigation.
+
+Download & Run (No Dependencies Needed)
+Zero Setup: Python and all required dependencies are bundled inside the .exe—no Python installation or extra libraries required.
+
+Supported OS: Windows 10 / Windows 11 (64-bit).
+
+First Launch: Because this is an unsigned standalone executable, Windows SmartScreen may appear on first run—select More info → Run anyway to start the app.
