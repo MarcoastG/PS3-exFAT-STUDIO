@@ -8,7 +8,7 @@
 
 A standalone Windows desktop manager and toolbox for **PS3 CFW / PS3HEN exFAT external drives**, **webMAN MOD**, and **PC emulators** (`RPCS3`, `PCSX2`, `DuckStation`, `PPSSPP`).
 
-> **Zero Setup:** Download **`0.04_PS3ExFATManager.exe`** from the [Releases](https://github.com/MarcoastG/PS3-exFAT-STUDIO/releases) page and run it directly on Windows 10/11 (64-bit)—Python and all dependencies are bundled inside.
+> **Zero Setup:** Download **`0.05_PS3ExFATManager.exe`** from the [Releases](https://github.com/MarcoastG/PS3-exFAT-STUDIO/releases) page and run it directly on Windows 10/11 (64-bit)—Python and all dependencies are bundled inside.
 
 <!-- Optional: Drag and drop a screenshot of the main XMB UI or Big Picture Mode here on GitHub! -->
 
@@ -41,7 +41,7 @@ A standalone Windows desktop manager and toolbox for **PS3 CFW / PS3HEN exFAT ex
 
 ## Quick Start
 
-1. Download **`0.04_PS3ExFATManager.exe`** from the [Releases](https://github.com/MarcoastG/PS3-exFAT-STUDIO/releases) page.
+1. Download **`0.05_PS3ExFATManager.exe`** from the [Releases](https://github.com/MarcoastG/PS3-exFAT-STUDIO/releases) page.
 2. *(First Launch)* If Windows SmartScreen appears on the unsigned `.exe`, click **More info → Run anyway**.
 3. Plug in your exFAT drive and select it from the **Drive** dropdown (or drag & drop games straight onto the window).
 4. *(Optional)* Open **Save Sync (FTP)** or **exFAT Toolbox...** and enter your PS3's local IP address for wireless FTP transfers and webMAN MOD controls.
