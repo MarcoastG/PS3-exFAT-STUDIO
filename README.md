@@ -52,4 +52,4 @@ Requires **Python 3.10+** (Windows 10/11):
 
 ```bash
 pip install pillow cryptography
-python ps3_exfat_manager.py
+pyinstaller --onefile --windowed ps3_exfat_manager.py
