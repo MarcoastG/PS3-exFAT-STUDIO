@@ -4,6 +4,8 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square)
 ![Latest Release](https://img.shields.io/badge/Release-v0.04-brightgreen?style=flat-square)
 
+<img width="3433" height="1372" alt="image" src="https://github.com/user-attachments/assets/f98afe40-4a78-46d8-92f3-102bff80c1ed" />
+
 A standalone Windows desktop manager and toolbox for **PS3 CFW / PS3HEN exFAT external drives**, **webMAN MOD**, and **PC emulators** (`RPCS3`, `PCSX2`, `DuckStation`, `PPSSPP`).
 
 > **Zero Setup:** Download **`0.04_PS3ExFATManager.exe`** from the [Releases](https://github.com/MarcoastG/PS3-exFAT-STUDIO/releases) page and run it directly on Windows 10/11 (64-bit)—Python and all dependencies are bundled inside.
