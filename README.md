@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square)
 ![Latest Release](https://img.shields.io/badge/Release-v0.04-brightgreen?style=flat-square)
 
-<img width="3433" height="1372" alt="image" src="https://github.com/user-attachments/assets/f98afe40-4a78-46d8-92f3-102bff80c1ed" />
+<img width="3432" height="1372" alt="image" src="https://github.com/user-attachments/assets/5d6f2930-b786-43b4-ac59-7aff4e053015" />
 
 A standalone Windows desktop manager and toolbox for **PS3 CFW / PS3HEN exFAT external drives**, **webMAN MOD**, and **PC emulators** (`RPCS3`, `PCSX2`, `DuckStation`, `PPSSPP`).
 
