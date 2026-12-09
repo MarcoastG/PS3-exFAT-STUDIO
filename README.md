@@ -1,4 +1,6 @@
 # PS3-exFAT-STUDIO
+<img width="2067" height="310" alt="Logo" src="https://github.com/user-attachments/assets/7fa4c9ab-fd67-4858-9c69-6132a3f26524" />
+
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(64--bit)-0078D6?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square)
