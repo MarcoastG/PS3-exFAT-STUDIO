@@ -3,7 +3,7 @@
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(64--bit)-0078D6?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square)
-![Latest Release](https://img.shields.io/badge/Release-v0.04-brightgreen?style=flat-square)
+![Latest Release](https://img.shields.io/badge/Release-v0.05-brightgreen?style=flat-square)
 
 <img width="3432" height="1372" alt="image" src="https://github.com/user-attachments/assets/5d6f2930-b786-43b4-ac59-7aff4e053015" />
 
