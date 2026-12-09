@@ -1,4 +1,3 @@
-# PS3-exFAT-STUDIO
 <img width="2067" height="310" alt="Logo" src="https://github.com/user-attachments/assets/7fa4c9ab-fd67-4858-9c69-6132a3f26524" />
 
 
